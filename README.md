@@ -1,10 +1,24 @@
+<p align="center"><img src="docs/banner.png" alt="Horizon_Contrat · pilotage sous Excel" width="100%"></p>
+
+<p align="center">
+  <img alt="Excel" src="https://img.shields.io/badge/Excel-0B1A4A?style=flat-square&logo=microsoftexcel&logoColor=white">
+  <img alt="Power Query" src="https://img.shields.io/badge/Power%20Query-0B1A4A?style=flat-square">
+  <img alt="Power Pivot" src="https://img.shields.io/badge/Power%20Pivot-0B1A4A?style=flat-square">
+  <img alt="DAX" src="https://img.shields.io/badge/DAX-0B1A4A?style=flat-square">
+  <img alt="VBA" src="https://img.shields.io/badge/VBA-0B1A4A?style=flat-square">
+  <img alt="Solveur" src="https://img.shields.io/badge/Solveur-0B1A4A?style=flat-square">
+  <img alt="Monte-Carlo" src="https://img.shields.io/badge/Monte--Carlo-0B1A4A?style=flat-square">
+</p>
+
 # Horizon_Contrat · pilotage d'un réseau de franchises sous Excel
 
 **Franck Nankeng** · [LinkedIn](https://www.linkedin.com/in/franck-nankeng-51b43b297/) · *[English summary below](#english-summary)*
 
 Suite Excel de pilotage pour un réseau fictif de **120 restaurants franchisés** répartis sur 4 régions, sur **24 mois** d'activité (septembre 2024 → août 2026). Cas d'étude sur données simulées.
 
-![Tableau de bord du réseau](docs/tableau-de-bord.png)
+<p align="center"><img src="docs/apercu.gif" alt="Aperçu animé du classeur" width="88%"></p>
+<p align="center"><sub>Le classeur en mouvement : tableau de bord, fiche magasin, constats, simulateur</sub></p>
+
 
 ## En bref
 
@@ -17,6 +31,8 @@ Suite Excel de pilotage pour un réseau fictif de **120 restaurants franchisés*
 | Automatisation | Couche VBA : construction du modèle Power Query / Power Pivot, PDF par magasin, formulaire de saisie, brouillons Outlook, journal |
 
 ## Ce que contient le classeur
+
+![Tableau de bord du réseau](docs/tableau-de-bord.png)
 
 | Feuille | Rôle |
 |---|---|
@@ -98,3 +114,13 @@ Excel management suite for a fictional network of **120 franchised restaurants**
 - **Analysis:** seven quantified findings written by formula (margin drift in 8 stores, shift to delivery from 15.4% to 26.9% of sales, two drifting suppliers, abnormal stock losses, like-for-like growth of 10.2% out of 12.8%, a 4.5% price increase isolated from volume, absenteeism covered by overtime).
 - **Decision:** an audit-selection simulator with scenarios, a sensitivity grid, Solver and 1,000 Monte Carlo draws. Central recommendation: audit 5 stores for €210k, expected net gain €68k.
 - **Automation:** a VBA layer that builds the Power Query / Power Pivot model, generates one PDF per store, provides a validated data-entry form and prepares Outlook drafts.
+
+---
+
+### Autres projets
+
+| [**Groupe Orvane**](https://github.com/Nganou1/orvane-powerbi) | [**Process mining achats**](https://github.com/Nganou1/process-mining-achats) | [**Projets IA & ML**](https://github.com/Nganou1/projets-ia) |
+|---|---|---|
+| Power BI · 143 mesures DAX · RLS | Python · PM4Py · audit SI | Python · machine learning · deep learning |
+
+[Tous mes dépôts](https://github.com/Nganou1?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/franck-nankeng-51b43b297/)

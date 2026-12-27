@@ -119,8 +119,8 @@ Excel management suite for a fictional network of **120 franchised restaurants**
 
 ### Autres projets
 
-| [**Groupe Orvane**](https://github.com/Nganou1/orvane-powerbi) | [**Process mining achats**](https://github.com/Nganou1/process-mining-achats) | [**Projets IA & ML**](https://github.com/Nganou1/projets-ia) |
-|---|---|---|
-| Power BI · 143 mesures DAX · RLS | Python · PM4Py · audit SI | Python · machine learning · deep learning |
+| [**Groupe Orvane**](https://github.com/Nganou1/orvane-powerbi) | [**Process mining achats**](https://github.com/Nganou1/process-mining-achats) | [**Projets IA & ML**](https://github.com/Nganou1/projets-ia) | [**Estimateur immobilier**](https://github.com/Nganou1/estimateur-immobilier) |
+|---|---|---|---|
+| Power BI · 143 mesures DAX · RLS | Python · PM4Py · audit SI | Python · machine learning · deep learning | Python · scikit-learn · Streamlit |
 
 [Tous mes dépôts](https://github.com/Nganou1?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/franck-nankeng-51b43b297/)
